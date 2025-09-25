@@ -1,0 +1,12 @@
+import math as m
+print(m.pow(2,3))
+son=int(input("son kiriting: "))
+print(m.pow(son,2))
+print(m.pow(son,3))
+print(m.pi*son)
+print(m.e*son)
+print((m.ceil(4.5)))
+print((m.floor(4.5)))
+input("tomonini soninin kiriting: ")
+print(son*4)
+print(m.pow(son,2))
